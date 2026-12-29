@@ -1,38 +1,34 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/onehourwest/.github/master/profile/media/one-hour-west.png" alt="One Hour West" width="100%">
-</p>
+<picture>
+  <img src="https://raw.githubusercontent.com/onehourwest/.github/master/profile/media/one-hour-west.jpg" alt="One Hour West" width="100%">
+</picture>
 
 <p align="center">
-  <a href="https://robertogomez.dev/brote/en/"><strong>Brote in English</strong></a> &nbsp; · &nbsp;
-  <a href="https://robertogomez.dev/brote/"><strong>Brote en español</strong></a> &nbsp; · &nbsp;
-  <a href="https://robertogomez.dev/brote/#contacto">Press / Prensa</a>
+  <a href="https://github.com/onehourwest/.github#readme-ov-file"><strong>Español</strong></a> &nbsp; · &nbsp;
+  <a href="https://robertogomez.dev/">Founder</a> &nbsp; · &nbsp;
+  <a href="https://robertogomez.dev/brote/en/#contacto">Contact</a>
 </p>
 
-## Brote
+One Hour West is an independent game studio in **Fuentes de Oñoro**, a village in western Spain. Walk a few minutes west into Portugal and the clocks go back an hour. That short walk gave us our name.
 
-**iOS & Android** &nbsp; · &nbsp; In development / En desarrollo
+## Brote · The Sleeping Valley
 
-<a href="https://robertogomez.dev/brote/">
-  <img src="https://raw.githubusercontent.com/onehourwest/.github/master/profile/media/brote.jpg" alt="Brote leaps between mossy platforms in search of a firefly. Brote salta entre plataformas de musgo en busca de una luciérnaga." width="100%">
+Brote is our first game, a 2D platformer for families. Two fireflies are hiding in the trees of the Sleeping Valley. Save your second jump for the highest branches or dash past the acorn patrolling the lower path.
+
+<a href="https://robertogomez.dev/brote/en/">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/onehourwest/.github/master/profile/media/brote.webp">
+    <img src="https://raw.githubusercontent.com/onehourwest/.github/master/profile/media/brote-cover.jpg" width="100%" alt="Brote leaps towards three sparks of light above a wooded valley at sunset.">
+  </picture>
 </a>
 
-### The Sleeping Valley
+**iOS & Android** · In development · [Explore the game](https://robertogomez.dev/brote/en/) · [Gameplay still](https://raw.githubusercontent.com/onehourwest/.github/master/profile/media/brote.jpg)
 
-A rabbit in a red scarf, two fireflies and an acorn patrolling the lower path. Time your second jump to reach the treetops, or dash past the acorn and explore the forest floor.
+### One jump, two phones
 
-Brote is our first game, a 2D platformer for families. [Explore the valley →](https://robertogomez.dev/brote/en/)
+In one of our tests, Brote picks up a seed in midair and lands on the next platform. Given the same taps on both phones, Brote should collect the seed at the same instant and land in the same spot.
 
-### El valle dormido
-
-Un conejo con bufanda roja, dos luciérnagas y una bellota que vigila el camino de abajo. Calcula el segundo salto para llegar a las copas de los árboles o ábrete paso con una embestida y explora el bosque a ras de suelo.
-
-Brote es nuestro primer juego, un plataformas 2D para jugar en familia. [Explora el valle →](https://robertogomez.dev/brote/)
+That’s why both versions share the same jump physics, written in **Swift**. We draw the valley with **SpriteKit** on iOS and with **Kotlin** and **Canvas** on Android.
 
 ---
 
-**One Hour West** · Fuentes de Oñoro, Salamanca, España
-
-Our emblem takes its shape from the *botón charro*, a traditional piece of silverwork from Salamanca.<br>
-El botón charro de nuestro emblema es un guiño a la platería de nuestra tierra.
-
-[Roberto Gómez](https://github.com/rgmez) · Founder & Engineer · [Portfolio](https://robertogomez.dev/)
+[Roberto Gómez](https://github.com/rgmez) · Founder & Engineer at One Hour West
