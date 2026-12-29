@@ -35,4 +35,4 @@ Curious about how we make games? We’ll publish regular articles about turning 
 
 ---
 
-[Roberto Gómez](https://github.com/rgmez) · Founder and software engineer · [Portfolio](https://robertogomez.dev/)
+[Roberto Gómez](https://github.com/rgmez) · Software engineer and creator of One Hour West · [Portfolio](https://robertogomez.dev/)
