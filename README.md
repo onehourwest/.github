@@ -4,15 +4,14 @@
 
 <p align="center">
   <a href="https://github.com/onehourwest"><strong>English</strong></a> &nbsp; · &nbsp;
-  <a href="https://robertogomez.dev/">Fundador</a> &nbsp; · &nbsp;
-  <a href="https://robertogomez.dev/brote/#contacto">Contacto</a>
+  <a href="https://robertogomez.dev/brote/#contacto">Prensa y contacto</a>
 </p>
 
-Somos un estudio independiente de videojuegos de **Fuentes de Oñoro**, Salamanca. Desde aquí puedes cruzar a pie a Portugal. Caminas unos minutos hacia el oeste y el reloj retrocede una hora. De ahí viene One Hour West.
+**One Hour West** es un estudio independiente de videojuegos con raíces en Fuentes de Oñoro (Salamanca). Desde el pueblo se puede cruzar a pie a Portugal, donde es una hora menos. Ese breve trayecto hacia el oeste da nombre al estudio.
 
 ## Brote · El valle dormido
 
-Brote es nuestro primer juego, un plataformas 2D para toda la familia. En el valle dormido, dos luciérnagas te esperan entre los árboles. Guarda el segundo salto para llegar a las ramas más altas o embiste a la bellota que vigila el camino de abajo.
+Nuestro primer título, **Brote**, es una aventura de plataformas en 2D para toda la familia. En el valle dormido, un conejo con bufanda roja busca dos luciérnagas. El doble salto le permite explorar las copas de los árboles y la embestida le abre paso entre los enemigos del bosque.
 
 <a href="https://robertogomez.dev/brote/">
   <picture>
@@ -21,14 +20,19 @@ Brote es nuestro primer juego, un plataformas 2D para toda la familia. En el val
   </picture>
 </a>
 
-**iOS y Android** · En desarrollo · [Descubre el juego](https://robertogomez.dev/brote/) · [Captura de la partida](https://raw.githubusercontent.com/onehourwest/.github/master/profile/media/brote.jpg)
+**En desarrollo para iOS y Android**<br>
+[Ficha del juego](https://robertogomez.dev/brote/) · [Captura de pantalla](https://raw.githubusercontent.com/onehourwest/.github/master/profile/media/brote.jpg)
 
-### El mismo salto en dos móviles
+### Arquitectura del juego
 
-En una de nuestras pruebas, Brote recoge una semilla en pleno salto y aterriza en la siguiente plataforma. Con las mismas pulsaciones, debería recogerla en el mismo instante y caer en el mismo sitio en ambos móviles.
+Las versiones de iOS y Android comparten un núcleo de simulación escrito en Swift. Cuando ajustamos la altura o el alcance de un salto, el cambio se aplica a ambas versiones.
 
-Por eso compartimos la física del salto en **Swift**. En iOS dibujamos el valle con **SpriteKit**. En Android usamos **Kotlin** y **Canvas**.
+En iOS renderizamos el valle y sus personajes con SpriteKit. En Android usamos la API de Canvas desde Kotlin.
+
+## One Hour West en LinkedIn
+
+¿Quieres conocer el trabajo del estudio? Publicaremos artículos periódicos sobre cómo convertimos ideas en prototipos, qué aprendemos al ver jugar a otras personas y qué herramientas podemos reutilizar de un juego a otro.
 
 ---
 
-[Roberto Gómez](https://github.com/rgmez) · Fundador e ingeniero de One Hour West
+[Roberto Gómez](https://github.com/rgmez) · Fundador e ingeniero de software · [Portfolio](https://robertogomez.dev/)

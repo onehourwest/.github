@@ -4,15 +4,14 @@
 
 <p align="center">
   <a href="https://github.com/onehourwest/.github#readme-ov-file"><strong>Español</strong></a> &nbsp; · &nbsp;
-  <a href="https://robertogomez.dev/">Founder</a> &nbsp; · &nbsp;
-  <a href="https://robertogomez.dev/brote/en/#contacto">Contact</a>
+  <a href="https://robertogomez.dev/brote/en/#contacto">Press and contact</a>
 </p>
 
-One Hour West is an independent game studio in **Fuentes de Oñoro**, a village in western Spain. Walk a few minutes west into Portugal and the clocks go back an hour. That short walk gave us our name.
+**One Hour West** is an independent game studio from Fuentes de Oñoro, a village in the province of Salamanca in western Spain. Our name comes from the short walk west into Portugal, where the clocks are an hour behind.
 
 ## Brote · The Sleeping Valley
 
-Brote is our first game, a 2D platformer for families. Two fireflies are hiding in the trees of the Sleeping Valley. Save your second jump for the highest branches or dash past the acorn patrolling the lower path.
+Our first game, **Brote**, is a 2D platformer for families. A rabbit in a red scarf sets out to find two fireflies in the Sleeping Valley. Players can double-jump through the treetops or dash past enemies on the forest floor.
 
 <a href="https://robertogomez.dev/brote/en/">
   <picture>
@@ -21,14 +20,19 @@ Brote is our first game, a 2D platformer for families. Two fireflies are hiding 
   </picture>
 </a>
 
-**iOS & Android** · In development · [Explore the game](https://robertogomez.dev/brote/en/) · [Gameplay still](https://raw.githubusercontent.com/onehourwest/.github/master/profile/media/brote.jpg)
+**In development for iOS and Android**<br>
+[Game overview](https://robertogomez.dev/brote/en/) · [Screenshot](https://raw.githubusercontent.com/onehourwest/.github/master/profile/media/brote.jpg)
 
-### One jump, two phones
+### Game architecture
 
-In one of our tests, Brote picks up a seed in midair and lands on the next platform. Given the same taps on both phones, Brote should collect the seed at the same instant and land in the same spot.
+Brote runs the same Swift simulation on iOS and Android. When we adjust the height or reach of a jump, the change carries over to both versions.
 
-That’s why both versions share the same jump physics, written in **Swift**. We draw the valley with **SpriteKit** on iOS and with **Kotlin** and **Canvas** on Android.
+We render the valley and its characters with SpriteKit on iOS. On Android, we use Kotlin and the Canvas API.
+
+## One Hour West on LinkedIn
+
+Curious about how we make games? We’ll publish regular articles about turning ideas into playable prototypes, what we learn from watching people play and which tools we can reuse across games.
 
 ---
 
-[Roberto Gómez](https://github.com/rgmez) · Founder & Engineer at One Hour West
+[Roberto Gómez](https://github.com/rgmez) · Founder and software engineer · [Portfolio](https://robertogomez.dev/)
