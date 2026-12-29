@@ -35,4 +35,4 @@ En iOS renderizamos el valle y sus personajes con SpriteKit. En Android usamos l
 
 ---
 
-[Roberto Gómez](https://github.com/rgmez) · Fundador e ingeniero de software · [Portfolio](https://robertogomez.dev/)
+[Roberto Gómez](https://github.com/rgmez) · Ingeniero de software y creador de One Hour West · [Portfolio](https://robertogomez.dev/)
