@@ -29,7 +29,7 @@ Las versiones de iOS y Android comparten un núcleo de simulación escrito en Sw
 
 En iOS renderizamos el valle y sus personajes con SpriteKit. En Android usamos la API de Canvas desde Kotlin.
 
-## One Hour West en LinkedIn
+## [One Hour West en LinkedIn](https://www.linkedin.com/company/onehourwest/)
 
 ¿Quieres conocer el trabajo del estudio? Publicaremos artículos periódicos sobre cómo convertimos ideas en prototipos, qué aprendemos al ver jugar a otras personas y qué herramientas podemos reutilizar de un juego a otro.
 

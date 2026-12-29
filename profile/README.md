@@ -29,7 +29,7 @@ Brote runs the same Swift simulation on iOS and Android. When we adjust the heig
 
 We render the valley and its characters with SpriteKit on iOS. On Android, we use Kotlin and the Canvas API.
 
-## One Hour West on LinkedIn
+## [One Hour West on LinkedIn](https://www.linkedin.com/company/onehourwest/)
 
 Curious about how we make games? We’ll publish regular articles about turning ideas into playable prototypes, what we learn from watching people play and which tools we can reuse across games.
 
